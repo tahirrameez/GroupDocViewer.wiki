@@ -3,3 +3,8 @@
 This article explains how to use GroupDocs.Viewer for .NET and how to expose it into a WCF Web service. The service will be exposed with two end points one for SOAP and Rest. The article also explain how to consume this web service from PHP, Documents can be converted to  2 formats(HTML, JPEG) by simply sending the file to web service. Supported file formats include: Microsoft Office, Visio, Project, and Outlook documents, as well as PDFs, AutoCAD, image files (TIFF, JPG, BMP, GIF, TIFF, etc.) and more.
 
 ##Requirement
+PHP 5.5
+Visual Studio 2012 or greater.
+GroupDocs .NET Viewer (installed)
+
+## Creating WCF Web Service
