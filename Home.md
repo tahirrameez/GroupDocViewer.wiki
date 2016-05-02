@@ -1,0 +1,3 @@
+# How to Expose the GroupDocs ASP.NET Document Viewer From WCF Web Service#
+
+This article explains how to use GroupDocs.Viewer for .NET and how to expose it into a WCF Web service. The service will be exposed with two end points one for SOAP and Rest. Documents can be converted to more then 30 formats by simply sending the file to web service. The Web service can both rasterize documents and convert them to SVG+HTML+CSS, delivering true-text high-fidelity rendering. Supported file formats include: Microsoft Office, Visio, Project, and Outlook documents, as well as PDFs, AutoCAD, image files (TIFF, JPG, BMP, GIF, TIFF, etc.) and more.
