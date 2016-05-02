@@ -8,3 +8,36 @@ Visual Studio 2012 or greater.
 GroupDocs .NET Viewer (installed)
 
 ## Creating WCF Web Service
+
+Create WCF web service with two End Points, find below code to create two end points for SOAP and REST in web config,
+
+ <system.serviceModel>
+    <services>
+      <service behaviorConfiguration="GDWebAPI.GDWebBehavior" name="GDWebAPI.GDWeb">
+        <endpoint address="soap" binding="basicHttpBinding" contract="GDWebAPI.IGDWeb">
+          <identity>
+            <dns value="localhost"/>
+          </identity>
+        </endpoint>
+        <endpoint address="rest" binding="webHttpBinding" behaviorConfiguration="restBehavior" contract="GDWebAPI.IGDWeb">
+          <identity>
+            <dns value="localhost"/>
+          </identity>
+        </endpoint>
+        <endpoint address="mex" binding="mexHttpBinding" contract="IMetadataExchange"/>
+      </service>
+    </services>
+    <behaviors>
+      <serviceBehaviors>
+        <behavior name="GDWebAPI.GDWebBehavior">
+          <serviceMetadata httpGetEnabled="true"/>
+          <serviceDebug includeExceptionDetailInFaults="false"/>
+        </behavior>
+      </serviceBehaviors>
+      <endpointBehaviors>
+        <behavior name="restBehavior">
+          <webHttp/>
+        </behavior>
+      </endpointBehaviors>
+    </behaviors>
+  </system.serviceModel>
