@@ -10,7 +10,7 @@ GroupDocs .NET Viewer (installed)
 ## Creating WCF Web Service
 
 Create WCF web service with two End Points, find below code to create two end points for SOAP and REST in web config,
-``
+```
      <system.serviceModel>
     <services>
       <service behaviorConfiguration="GDWebAPI.GDWebBehavior" name="GDWebAPI.GDWeb">
