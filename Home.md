@@ -62,3 +62,54 @@ Define the operation contract to return response in Json,
 
 ## Consuming the Web Service from PHP
 
+As we have exposed the web service operations in such a way that they are accessible via java script, 
+Set the web service path with below code, make sure to change the localhost:10686 with your web service path
+
+     <script type='text/javascript'> $.ui.groupdocsViewer.prototype.applicationPath = 'http://localhost:10686/GDWeb.svc';      </script>
+
+
+For converting to HTML representation below code will be used,
+
+    <script>
+         // For Html Representation
+         $(function () {
+             $('#viewerHtmlDiv').groupdocsViewer({
+                 filePath: 'CV.pdf',
+                 zoomToFitWidth: true,
+                 showFolderBrowser: true,
+                 showHeader: true,
+                 showPaging: true,
+                 showZoom: true,
+                 useHtmlThumbnails: true,
+                 width: 800,
+                 height: 900,
+                 useHtmlBasedEngine: true,
+                 showDownload: true,
+                 downloadPdfFile: true,
+                 showPrint: true
+             });
+         });
+</script>
+
+For Jpeg conversion below script will be used.
+    <script>
+         //For Image Representation
+         $(function () {
+             $('#viewerImageDiv').groupdocsViewer({
+                 filePath: 'demo.docx',
+                 zoomToFitWidth: true,
+                 showFolderBrowser: true,
+                 showThumbnails: true,
+                 showZoom: true,
+                 showHeader: true,
+                 showPaging: true,
+                 width: 650,
+                 height: 900,
+                 useHtmlBasedEngine: false,
+                 showDownload: true,
+                 downloadPdfFile: false,
+                 showPrint: true,
+                 usePdfPrinting: false
+             });
+         });
+</script>
