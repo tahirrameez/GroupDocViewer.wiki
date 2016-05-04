@@ -92,6 +92,7 @@ For converting to HTML representation below code will be used,
 </script>
 
 For Jpeg conversion below script will be used.
+  
     <script>
          //For Image Representation
          $(function () {
