@@ -42,3 +42,16 @@ Create WCF web service with two End Points, find below code to create two end po
     </behaviors>
   </system.serviceModel>
     
+## Setting Up WCF Web Service 
+
+
+``
+ [ServiceContract]
+    public interface IGDWeb
+    {
+        [OperationContract]
+        [WebInvoke(Method = "POST", UriTemplate = "ViewDocument", ResponseFormat = WebMessageFormat.Json)]
+
+        ViewDocumentResponse ViewDocument(ViewDocumentParameters request);
+
+    }
