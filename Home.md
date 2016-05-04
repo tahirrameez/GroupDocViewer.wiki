@@ -48,7 +48,7 @@ Create WCF web service with two End Points, find below code to create two end po
    
  
 ###  Setting Up WCF Web Service 
-Define the operation contract to return the response in Json,
+Define the operation contract to return response in Json,
 
      [ServiceContract]
     public interface IGDWeb
@@ -59,3 +59,6 @@ Define the operation contract to return the response in Json,
         ViewDocumentResponse ViewDocument(ViewDocumentParameters request);
 
     }
+
+## Consuming the Web Service from PHP
+
