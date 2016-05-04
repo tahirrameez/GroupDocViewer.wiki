@@ -4,7 +4,9 @@ This article explains how to use GroupDocs.Viewer for .NET and how to expose it 
 
 ##Requirement
 PHP 5.5
+
 Visual Studio 2012 or greater.
+
 GroupDocs .NET Viewer (installed)
 
 ## Creating WCF Web Service
@@ -41,11 +43,12 @@ Create WCF web service with two End Points, find below code to create two end po
       </endpointBehaviors>
     </behaviors>
   </system.serviceModel>
-    
-## Setting Up WCF Web Service 
+ 
+
+ 
+###  Setting Up WCF Web Service 
 
 
-``
  [ServiceContract]
     public interface IGDWeb
     {
