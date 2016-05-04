@@ -1,6 +1,6 @@
 # How to Expose the GroupDocs ASP.NET Document Viewer From WCF Web Service#
 
-This article explains how to use GroupDocs.Viewer for .NET and how to expose it through a WCF Web service. The service will be exposed with two end points one for SOAP and Rest. The article also explain how to consume this web service from PHP, Documents can be converted to  2 formats(HTML, JPEG) by simply sending the file to web service. Supported file formats include: Microsoft Office, Visio, Project, as well as PDFs, image files (TIFF, JPG, BMP, GIF, TIFF, etc.) and more.
+This article explains how to use GroupDocs.Viewer for .NET and how to expose it through a WCF Web service. The service will be exposed with two end points for SOAP and Rest each. The article also explain how to consume this web service from PHP, Documents can be converted to  two formats(HTML, JPEG) by simply sending the file to web service. Supported file formats include: Microsoft Office, Visio, Project, as well as PDFs, image files (TIFF, JPG, BMP, GIF, TIFF, etc.) and more.
 
 ##Requirement
 PHP 5.5
@@ -113,3 +113,5 @@ For Jpeg conversion below script will be used.
              });
          });
 </script>
+
+These functions are required to pass parameters to the Web service, if FilePath parameter is empty, path of file has to be selected manually.
